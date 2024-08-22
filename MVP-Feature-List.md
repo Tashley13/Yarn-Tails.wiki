@@ -15,12 +15,6 @@ A logged in user can:
 * update their own review
 * delete their own review
 
-# Checkout
-A logged in user can:
-* view the patterns they wish to checkout
-* update the patterns in their checkout
-* remove patterns from the checkout
-* checkout a pattern
 
 
 
